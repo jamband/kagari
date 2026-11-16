@@ -3,9 +3,9 @@ packages:
 
 catalog:
   "@types/node": 24.19.2
-  hono: 4.13.14
+  hono: 4.13.18
   typescript: 7.0.2
-  vite: 8.3.5
+  vite: 8.3.8
 
 minimumReleaseAge: 4320
 
